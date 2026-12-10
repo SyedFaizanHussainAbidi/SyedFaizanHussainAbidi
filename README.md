@@ -1,16 +1,40 @@
-## Hi there 👋
+# Syed Faizan Hussain Abidi
 
-<!--
-**SyedFaizanHussainAbidi/SyedFaizanHussainAbidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**WordPress Developer** building custom themes, plugins and ACF-powered sites. Frontend developer, currently growing my React.js skills.
 
-Here are some ideas to get you started:
+Based in Karachi, Pakistan (UTC+5). Open to remote WordPress and frontend work with international teams and clients.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Custom WordPress themes and child themes (including Hello Elementor)
+- WordPress plugins: custom post types, taxonomies, REST API endpoints, secure AJAX
+- Advanced Custom Fields (ACF): options pages, repeaters, flexible content, Local JSON
+- WooCommerce customization
+- Website migrations and performance optimization
+- Shopify and Squarespace builds
+
+## Experience
+
+- 3+ years of web development
+- 70+ WordPress websites, 20+ Shopify websites, 10+ Squarespace websites
+
+## Tech stack
+
+**CMS:** WordPress, WooCommerce, Elementor, ACF, Shopify, Squarespace
+**Languages:** PHP, JavaScript (ES6+), HTML, CSS
+**Frontend:** React.js (learning), jQuery
+**Tools:** Git, GitHub, WP-CLI, Composer, npm
+
+## How I build
+
+- Sanitize input, escape output, check nonces and user capabilities
+- Follow WordPress Coding Standards and keep code modular
+- Document every project with setup steps, usage and known limitations
+
+## Currently
+
+Running a 30-day build challenge: one WordPress or PHP project and one React or JavaScript project each day. New repositories will appear here as they are finished and reviewed.
+
+## Contact
+
+- Website: [about.me/syedfaizanhhussainabidi](https://about.me/syedfaizanhhussainabidi)
